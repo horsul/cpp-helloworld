@@ -4,7 +4,7 @@
       "name": "C/C++: g++ сборка и отладка активного файла",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${fileDirname}/${fileBasenameNoExtension}",
+      "program": "${fileDirname}/main.exe",
       "args": [],
       "stopAtEntry": false,
       "cwd": "${fileDirname}",
