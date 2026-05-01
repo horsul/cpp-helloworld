@@ -3,13 +3,13 @@
     {
       "type": "cppbuild",
       "label": "C/C++: g++ сборка активного файла",
-      "command": "/usr/bin/g++",
+      "command": "/usr/bin/g++-13",
       "args": [
-        "-fdiagnostics-color=always",
+        "-std=c++20",
         "-g",
         "${file}",
         "-o",
-        "${fileDirname}/main.exe"
+        "${fileDirname}/main.exe",
       ],
       "options": {
         "cwd": "${fileDirname}"
